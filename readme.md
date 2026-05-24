@@ -2,14 +2,33 @@
 
 > eCommerce platform built with the MERN stack & Redux.
 
+This repository is maintained and enhanced by **Ronit Kumar**, showcasing advanced full-stack capabilities, optimization, and bug resolutions built on top of the original platform by Brad Traversy.
+
 <img src="./frontend/public/images/screens.png">
 
-This project is part of my [MERN Stack From Scratch | eCommerce Platform](https://www.traversymedia.com/mern-stack-from-scratch) course. It is a full-featured shopping cart with PayPal & credit/debit payments.
+---
 
-This is version 2.0 of the app, which uses Redux Toolkit. The first version can be found [here](https://proshopdemo.dev)
+## Developer & Contributor
+
+### **Ronit Kumar**
+- **Role:** Lead Developer / Maintainer
+- **Objective:** Modernizing, resolving production bugs, and enhancing safety and state consistency.
+
+---
+
+## Key Tech Stack
+
+- **Frontend:** React (Vite), Redux Toolkit, RTK Query, React Bootstrap.
+- **Backend:** Node.js, Express, MongoDB with Mongoose.
+- **Authentication:** JWT in HTTP-Only Cookies.
+- **Integration:** PayPal SDK sandbox payments.
+
+---
 
 <!-- toc -->
 
+- [Developer & Contributor](#developer--contributor)
+- [Key Tech Stack](#key-tech-stack)
 - [Features](#features)
 - [Usage](#usage)
   - [Env Variables](#env-variables)
@@ -17,8 +36,7 @@ This is version 2.0 of the app, which uses Redux Toolkit. The first version can 
   - [Run](#run)
 - [Build & Deploy](#build--deploy)
   - [Seed Database](#seed-database)
-
-* [Bug Fixes, corrections and code FAQ](#bug-fixes-corrections-and-code-faq)
+- [Bug Fixes, corrections and code FAQ](#bug-fixes-corrections-and-code-faq)
   - [BUG: Warnings on ProfileScreen](#bug-warnings-on-profilescreen)
   - [BUG: Changing an uncontrolled input to be controlled](#bug-changing-an-uncontrolled-input-to-be-controlled)
   - [BUG: All file types are allowed when updating product images](#bug-all-file-types-are-allowed-when-updating-product-images)
@@ -37,9 +55,10 @@ This is version 2.0 of the app, which uses Redux Toolkit. The first version can 
     - [Vite has a different script to run the dev server](#vite-has-a-different-script-to-run-the-dev-server)
     - [A final note:](#a-final-note)
   - [FIX: issues with LinkContainer](#fix-issues-with-linkcontainer)
-  * [License](#license)
+- [License](#license)
 
 <!-- tocstop -->
+
 
 ## Features
 
